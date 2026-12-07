@@ -1,5 +1,5 @@
 [build]
-  command = "python3 .github/scripts/validate_event_dates.py && python3 .github/scripts/convert_avif.py && hugo --gc --minify"
+  command = "ffmpeg -version && python3 .github/scripts/validate_event_dates.py && python3 .github/scripts/convert_avif.py && hugo --gc --minify"
   publish = "public"
 
 [build.environment]
